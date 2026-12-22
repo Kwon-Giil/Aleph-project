@@ -1,0 +1,11 @@
+# 게이트 무결성에 관련된 파일은 보안 관리자(3A) 승인 필수 (명세 3-3 TAMPERING 방지)
+# 저장소 Ruleset 에서 "Require review from Code Owners" 를 켜면 강제된다.
+/contracts/                @Kwon-Giil
+/core/app/main.py          @Kwon-Giil
+/core/app/interfaces.py    @Kwon-Giil
+/core/app/prescan.py       @Kwon-Giil
+/.github/                  @Kwon-Giil
+# AI 에이전트 지시 파일 (에이전트가 스스로 규칙을 바꾸지 못하게)
+/AGENTS.md                 @Kwon-Giil
+/CLAUDE.md                 @Kwon-Giil
+/GEMINI.md                 @Kwon-Giil

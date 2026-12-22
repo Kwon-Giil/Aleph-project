@@ -1,0 +1,31 @@
+# ---- Commissar 기본 차단 (명세 3-6) ----
+.env
+.env.*
+!.env.example
+*.env
+!*.env.example
+*secret*.json
+credentials.json
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# ---- 로컬 데이터 ----
+db/
+*.log
+.DS_Store
+.vscode/
+.idea/

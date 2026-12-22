@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.2.3",
+  "request_type": "INITIAL",
+  "trigger": {"event_type": "PUSH", "event_action": null, "source_event_id": null},
+  "repository": {
+    "scm_provider": "GITEA",
+    "repository_id": "1",
+    "owner": "example-owner",
+    "name": "qa-dummy",
+    "visibility": "PRIVATE",
+    "default_branch": "main"
+  },
+  "revision": {
+    "head_sha": "0123456789abcdef0123456789abcdef01234567",
+    "base_sha": "abcdef0123456789abcdef0123456789abcdef01",
+    "source_ref": "refs/heads/main",
+    "target_ref": null,
+    "pull_request_number": null,
+    "changed_files": ["app/main.py", "README.md"],
+    "recent_commits_summary": [
+      {"sha": "abcdef01", "author": "dev01", "message": "add login page", "files": ["app/main.py"]}
+    ]
+  },
+  "initiator": {"platform_user_id": "2", "username": "dev01", "actor_type": "HUMAN"},
+  "execution": {
+    "ci_provider": "GITEA_HOOK",
+    "pipeline_id": "pre-receive",
+    "ci_run_id": "0123456789ab",
+    "run_number": null,
+    "attempt": 1,
+    "runner_type": "SELF_HOSTED",
+    "runner_id": null,
+    "timeout_seconds": 90
+  },
+  "gate": {"gate_stage": "PRE_MERGE", "policy_profile_id": "default-security-policy", "policy_version": "1.2.3"},
+  "analysis_scope": {"analysis_mode": "DIFF_WITH_CONTEXT"},
+  "github_native_security": {"enabled": false},
+  "authentication": {"auth_provider": "GITEA", "auth_method": "NONE", "credential_ref": null},
+  "requested_at": "2026-12-22T06:00:00Z",
+  "tracking": {"event_delivery_id": null, "idempotency_key": "gitea:1:0123456789abcdef0123456789abcdef01234567:refs/heads/main"}
+}
